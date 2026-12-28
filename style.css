@@ -350,3 +350,8 @@ button:disabled {
         justify-self: center;
     }
 }
+
+#projetos,
+#projetos .category:first-child {
+    border-top: none;
+}
